@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '9c8627d1b8d0ea7d81322adad66fdd9d0d34bbdc'
+      CAPTURE_REVISION: '64f41c3d81b14ae0c0673c7de64a04fb855f23d8'
       PROOF_PAGE: 'science/entropy-bound.md'
     steps:
       - name: Check out validation helper source
