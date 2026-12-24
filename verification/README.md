@@ -47,7 +47,7 @@ The program enumerates the unflagged paths. It checks that Bob can recover every
 
 ```math
 F_{\mathrm{cap}}=L\frac{2q}{1+q}
-\Pr\{\operatorname{Bin}(L-1,q/2)\le k-1\}.
+\Pr\{\mathrm{Bin}(L-1,q/2)\le k-1\}.
 ```
 
 For example, take two blocks, four bins, $`q=1/4`$ and space for one label. For either block, a retained photon at Alice in the other block would put one of the two interfering paths above the cap. The other block leaves room with probability $`7/8`$, giving $`(2/5)(7/8)=7/20`$ information per block. The probability of actual overflow is only $`1/64`$. The loss of information depends on survival of **both** paths.
