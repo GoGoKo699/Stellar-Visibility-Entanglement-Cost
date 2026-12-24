@@ -10,6 +10,10 @@ A local detector can reveal when a photon arrived, but it also reveals which tel
 4. [Precision](precision.md) separates sampling fluctuations from clock error. The receiver approaches the best possible leading risk by shortening the blocks and increasing the clock size.
 5. [The converse](converse.md) uses all allowed visibilities at once. After transposing one site, a small coherence couples the vacuum to a two-photon matrix index. This suppresses the growth of the analytically continued decision probability. A low-degree polynomial then approximates it unless the initial entanglement is large. Such a polynomial cannot resolve the required change near zero.
 
+## Is a return path necessary?
+
+The [one-photon comparison](one-way.md) fixes the input and varies the communication rule. For a common sign mean the one-way receiver packs only the retained bin labels. Its [converse](entropy-bound.md) charges the memory once across all possible changes of one path. Applied to the same promised input, the interactive clock can recover asymptotically all the local Fisher information with fewer Bell pairs. The [two-block receiver](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/4c9733f5e843f5b4cd478d0d5fa34e6040acd6e3/science/fisher.md) shows why simply adding separate limits fails.
+
 ## A calibration example
 
 Take four slots of brightness 1/4 and true visibility 0.6. The normal-mode means per slot are 0.2 and 0.05. The probabilities of one plus photon and one minus photon, respectively, **with every other mode empty**, are approximately 0.26450 and 0.07557. Their difference is approximately 0.18893. Even after conditioning on a single photon the mean sign is only 5/9. This is why the receiver inverts the exact block response.

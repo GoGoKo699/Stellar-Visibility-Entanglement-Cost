@@ -4,7 +4,19 @@
 
 The signed visibility is the normalized mean difference between the two outputs of a balanced beam splitter. Neither telescope sees that difference alone. The receiver stores the light locally and uses Bell pairs to compare time blocks in superposition.
 
-## The resource law
+## What changes if only Alice sends messages?
+
+For a direct comparison, promise one photon per block with an independent hidden bin and a sign of common mean $`v`$. In $`L`$ blocks with $`L`$ bins each, a total of $`\lfloor L\log_2 L/8\rfloor`$ Bell pairs gives the following limiting Fisher information per block at zero.
+
+| Allowed processing | Information per block |
+| --- | --- |
+| Fixed separate Bell allocations | 1/8 |
+| Collective one-way processing | 2/5 |
+| Collective processing with return messages | 1 |
+
+[Quantum Telescope Entanglement Cost](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost) supplies the [one-way formula and two-block example](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/4c9733f5e843f5b4cd478d0d5fa34e6040acd6e3/science/fisher.md). Here the [compression protocol](science/one-way.md) and [entropy bound](science/entropy-bound.md) determine the sharp rate. The comparison uses the same promised inputs in all three rows. The thermal theorem below includes vacuum and multiple photons.
+
+## The thermal resource law
 
 Let $`\varepsilon`$ be the known mean number of photons per pair of temporal modes and $`n=N\varepsilon`$ the expected total in $`N`$ independent pairs. For any fixed $`C\gt1`$ require mean squared error at most $`C/n`$ uniformly over real visibilities from −1 to 1.
 
@@ -42,6 +54,8 @@ Run from the repository root with Python 3.10 or later.
 python -m pip install -r verification/requirements.txt
 python -m unittest discover -s verification -v
 python verification/test_receiver.py
+python verification/capped_receiver.py
+OPENBLAS_NUM_THREADS=1 python verification/stress_entropy.py
 ```
 
 ## Purpose and contact

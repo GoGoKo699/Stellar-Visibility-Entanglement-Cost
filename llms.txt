@@ -10,10 +10,12 @@
 - [Resources](science/resources.md) for optical capture, reversible scans, both teleportations, classical communication, digital synthesis and accuracy.
 - [Precision](science/precision.md) for the combined-beam benchmark, clock moments, worst-case constant and tuning for any fixed risk factor above one.
 - [Converse](science/converse.md) for the Fock cutoff, partial transpose, complex disk, Taylor estimate and Bernstein inequality.
+- [One-way visibility](science/one-way.md) compares fixed separate allocations, collective compression and the interactive clock at zero with one guaranteed photon per block.
+- [Entropy bound](science/entropy-bound.md) proves the matching one-way converse for noncommuting label matrices and extends it to entanglement of formation.
 - [Learning bridge](learning/README.md) and [30 milestones](learning/MILESTONES.md) for a guided route from finite quantum registers.
 - [Comparisons](references/RELATED_WORK.md) and [bibliography](references/references.bib) for time tagging, state merging and counting.
 - [Reproduction](verification/README.md) for commands, numerical tolerances, finite examples and their limits.
 
 ## Interpretation
 
-Keep expected photon count separate from the number of slots. All occupations are included. Only the one-photon sector contributes a signed score. The two-site theorem allows coherent processing of the full exposure and ideal phase control. A fixed accuracy factor can be arbitrarily close to one with separate fixed settings. The exact entanglement prefactor, equality at factor one and a matching fixed-brightness cost are open.
+Keep expected photon count separate from the number of slots. The thermal experiment includes all occupations. The local Fisher comparison separately assumes one photon per block. Only the one-photon sector contributes a signed score. The two-site theorem allows coherent processing of the full exposure and ideal phase control. A fixed accuracy factor can be arbitrarily close to one with separate fixed settings. The exact entanglement prefactor, equality at factor one and a matching fixed-brightness cost are open.
