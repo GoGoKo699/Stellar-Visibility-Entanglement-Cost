@@ -39,7 +39,7 @@ Use eigenpairs $`(\beta_b,|b\rangle)`$ on the support of $`G_T`$ and $`(\alpha_a
  g_{z,T,i}&=\sum_{b,a,j}
  \beta_b|\langle j,a|b\rangle|^2
  \frac{\gamma_{ba}}{1+\gamma_{ba}},\\
- F&=4\,2^{-L}\sum_{z,T}\sum_{i\in T} g_{z,T,i}.
+ F&=4\cdot 2^{-L}\sum_{z,T}\sum_{i\in T} g_{z,T,i}.
 \end{aligned}
 ```
 
