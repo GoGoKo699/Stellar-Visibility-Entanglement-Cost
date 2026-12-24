@@ -12,7 +12,7 @@ A local detector can reveal when a photon arrived, but it also reveals which tel
 
 ## Is a return path necessary?
 
-The [one-photon comparison](one-way.md) fixes the input and varies the communication rule. For a common sign mean the one-way receiver packs only the retained bin labels. Its [converse](entropy-bound.md) charges the memory once across all possible changes of one path. Applied to the same promised input, the interactive clock can recover asymptotically all the local Fisher information with fewer Bell pairs. The [two-block receiver](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/4c9733f5e843f5b4cd478d0d5fa34e6040acd6e3/science/fisher.md) shows why simply adding separate limits fails.
+The [one-photon comparison](one-way.md) fixes the input and varies the communication rule. For a common sign mean the one-way receiver packs only the retained bin labels. Its [converse](entropy-bound.md) charges the memory once across all possible changes of one path. Applied to the same promised input, the interactive clock can recover asymptotically all the local Fisher information with fewer Bell pairs. The [two-block receiver](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/b822cbd4a02167e380f5fcaa8a11d71d30d49ecd/science/fisher.md) shows why simply adding separate limits fails.
 
 ## A calibration example
 

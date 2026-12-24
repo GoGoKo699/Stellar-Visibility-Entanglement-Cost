@@ -14,7 +14,7 @@ For a direct comparison, promise one photon per block with an independent hidden
 | Collective one-way processing | 2/5 |
 | Collective processing with return messages | 1 |
 
-[Quantum Telescope Entanglement Cost](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost) supplies the [one-way formula and two-block example](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/4c9733f5e843f5b4cd478d0d5fa34e6040acd6e3/science/fisher.md). Here the [compression protocol](science/one-way.md) and [entropy bound](science/entropy-bound.md) determine the sharp rate. The comparison uses the same promised inputs in all three rows. The thermal theorem below includes vacuum and multiple photons.
+[Quantum Telescope Entanglement Cost](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost) supplies the [one-way formula and two-block example](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/b822cbd4a02167e380f5fcaa8a11d71d30d49ecd/science/fisher.md). Here the [compression protocol](science/one-way.md) and [entropy bound](science/entropy-bound.md) determine the sharp rate. The comparison uses the same promised inputs in all three rows. The thermal theorem below includes vacuum and multiple photons.
 
 ## The thermal resource law
 

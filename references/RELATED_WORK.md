@@ -14,7 +14,7 @@
 
 ## Keeping the promise fixed
 
-The [many-block sign experiment](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/4c9733f5e843f5b4cd478d0d5fa34e6040acd6e3/science/fisher.md) in Quantum Telescope Entanglement Cost derives the one-way edge formula, the single-block Fisher optimum and the two-block qubit witness. The [one-way rate](../science/one-way.md) here uses those edges together with a common entropy bound. This separates the cost of a return path from that of replacing a one-photon promise with thermal statistics. The [proof](../science/entropy-bound.md) uses strong subadditivity in [Watrous, Chapter 5, Eq. (5.185)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf#page=33).
+The [many-block sign experiment](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/b822cbd4a02167e380f5fcaa8a11d71d30d49ecd/science/fisher.md) in Quantum Telescope Entanglement Cost derives the one-way edge formula, the single-block Fisher optimum and the two-block qubit witness. The [one-way rate](../science/one-way.md) here uses those edges together with a common entropy bound. This separates the cost of a return path from that of replacing a one-photon promise with thermal statistics. The [proof](../science/entropy-bound.md) uses strong subadditivity in [Watrous, Chapter 5, Eq. (5.185)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf#page=33).
 
 ## Quantum and statistical ingredients
 
