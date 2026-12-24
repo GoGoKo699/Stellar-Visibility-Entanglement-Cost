@@ -1,0 +1,19 @@
+# Stellar Visibility Entanglement Cost
+
+> Two telescopes estimate one real visibility from an entire thermal exposure. The resource is the initial Bell-pair supply. Local capture, storage and scans are additional costs.
+
+## Reading paths
+
+- [Story and worked example](README.md) and [science map](science/README.md) for the physical question and calibration.
+- [Model and theorem](science/model.md) for equal brightness, calibration, independent slots, the uniform loss and joint sparse limit.
+- [Receiver](science/receiver.md) for thermal probabilities, compression, controlled exchange, sine clock and inverse response.
+- [Resources](science/resources.md) for optical capture, reversible scans, both teleportations, classical communication, digital synthesis and accuracy.
+- [Precision](science/precision.md) for the combined-beam benchmark, clock moments, worst-case constant and tuning for any fixed risk factor above one.
+- [Converse](science/converse.md) for the Fock cutoff, partial transpose, complex disk, Taylor estimate and Bernstein inequality.
+- [Learning bridge](learning/README.md) and [30 milestones](learning/MILESTONES.md) for a guided route from finite quantum registers.
+- [Comparisons](references/RELATED_WORK.md) and [bibliography](references/references.bib) for time tagging, state merging and counting.
+- [Reproduction](verification/README.md) for commands, numerical tolerances, finite examples and their limits.
+
+## Interpretation
+
+Keep expected photon count separate from the number of slots. All occupations are included. Only the one-photon sector contributes a signed score. The two-site theorem allows coherent processing of the full exposure and ideal phase control. A fixed accuracy factor can be arbitrarily close to one with separate fixed settings. The exact entanglement prefactor, equality at factor one and a matching fixed-brightness cost are open.
