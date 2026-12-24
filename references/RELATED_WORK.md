@@ -12,6 +12,10 @@
 
 [Zhang and Jennewein](https://arxiv.org/abs/2501.16670) study optical phase references under a local photon-number superselection rule. [Weak-Light Loss Readout](https://github.com/GoGoKo699/Weak-Light-Loss-Readout/blob/ea67afb614cf2557527b6f8ad52ebeeb291e98f0/science/model.md) considers a lossy optical reference per unheralded slot. Here local phase conventions and coherent vacuum control are supplied. Turning the Bell budget into a physical reference or repeater budget would require additional analysis.
 
+## Keeping the promise fixed
+
+The [many-block sign experiment](https://github.com/GoGoKo699/Quantum-Telescope-Entanglement-Cost/blob/b822cbd4a02167e380f5fcaa8a11d71d30d49ecd/science/fisher.md) in Quantum Telescope Entanglement Cost derives the one-way edge formula, the single-block Fisher optimum and the two-block qubit witness. The [one-way rate](../science/one-way.md) here uses those edges together with a common entropy bound. This separates the cost of a return path from that of replacing a one-photon promise with thermal statistics. The [proof](../science/entropy-bound.md) uses strong subadditivity in [Watrous, Chapter 5, Eq. (5.185)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf#page=33).
+
 ## Quantum and statistical ingredients
 
 - [Bennett and colleagues](https://doi.org/10.1103/PhysRevLett.70.1895) give the teleportation primitive. [Entanglement-Assisted SWAP Test](https://github.com/GoGoKo699/Entanglement-Assisted-Swap-Test/blob/73835519e229350df0cc20b4fe5d591635878554/science/estimation.md) prices one-pair unbiased overlap estimation. The present circuit needs a coherent controlled operation that can be repeated on the same stored light.
